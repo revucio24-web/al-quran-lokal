@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/amiri/400.css";
+@import "@fontsource/amiri/700.css";
+@import "@fontsource/amiri-quran/400.css";
+
+:root,
+[data-theme="light"] {
+  --bg-page: #f7f4ee;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f1ece2;
+  --bg-elevated: #ffffff;
+  --bg-active: #e7f3ee;
+  --border-subtle: #e5dfd3;
+  --border-strong: #d4cbb9;
+  --text-primary: #1a2421;
+  --text-secondary: #53625c;
+  --text-muted: #7a8781;
+  --accent: #0f5c44;
+  --accent-hover: #0a4633;
+  --accent-soft: #e6f4ee;
+  --accent-contrast: #ffffff;
+  --gold: #b08328;
+  --gold-soft: #faf2df;
+}
+
+[data-theme="sepia"] {
+  --bg-page: #f2e8d5;
+  --bg-surface: #fbf5e9;
+  --bg-surface-soft: #eadec8;
+  --bg-elevated: #fdf8ee;
+  --bg-active: #e4ebd9;
+  --border-subtle: #dfd1b8;
+  --border-strong: #cab99b;
+  --text-primary: #2d2418;
+  --text-secondary: #5f503c;
+  --text-muted: #84725a;
+  --accent: #185840;
+  --accent-hover: #104230;
+  --accent-soft: #e2ede6;
+  --accent-contrast: #ffffff;
+  --gold: #9a6e1d;
+  --gold-soft: #f4e7c9;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0c1311;
+  --bg-surface: #131e1b;
+  --bg-surface-soft: #1a2824;
+  --bg-elevated: #172420;
+  --bg-active: #143228;
+  --border-subtle: #22352f;
+  --border-strong: #314b43;
+  --text-primary: #edf2ef;
+  --text-secondary: #a4b5ae;
+  --text-muted: #788b84;
+  --accent: #34c291;
+  --accent-hover: #25a579;
+  --accent-soft: #133127;
+  --accent-contrast: #061c14;
+  --gold: #e0b75e;
+  --gold-soft: #2a2415;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Amiri', 'Traditional Arabic', serif;
+  line-height: 2.35;
+  word-spacing: 0.08em;
+}
+
+.font-arabic-ui {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
